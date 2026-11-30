@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+:root {
+  /* Core Jaipur Palette */
+  --terracotta: #C85A32;
+  --terracotta-dark: #A64623;
+  --terracotta-light: #DF7A55;
+  --cream: #FAF7F2;
+  --espresso: #2C1E16;
+
+  /* Supporting Warm Earthy Neutrals & Heritage Accents */
+  --sand: #F2EAE0;
+  --linen: #E6DDD0;
+  --cocoa: #5C473C;
+  --chai: #8C7263;
+  --marigold: #D49B35;
+  --cardamom: #6E7B5B;
+
+  /* Semantic Theme Tokens */
+  --background: var(--cream);
+  --foreground: var(--espresso);
+  --surface: #FFFFFF;
+  --surface-muted: var(--sand);
+  --primary: var(--terracotta);
+  --primary-hover: var(--terracotta-dark);
+  --primary-foreground: var(--cream);
+  --muted: var(--sand);
+  --muted-foreground: var(--cocoa);
+  --accent: var(--marigold);
+  --accent-foreground: var(--espresso);
+  --border: var(--linen);
+  --ring: var(--terracotta);
+}
+
+@theme inline {
+  /* Brand Palette Utilities */
+  --color-terracotta: var(--terracotta);
+  --color-terracotta-dark: var(--terracotta-dark);
+  --color-terracotta-light: var(--terracotta-light);
+  --color-cream: var(--cream);
+  --color-espresso: var(--espresso);
+  --color-sand: var(--sand);
+  --color-linen: var(--linen);
+  --color-cocoa: var(--cocoa);
+  --color-chai: var(--chai);
+  --color-marigold: var(--marigold);
+  --color-cardamom: var(--cardamom);
+
+  /* Semantic Color Utilities */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-surface-muted: var(--surface-muted);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-border: var(--border);
+  --color-ring: var(--ring);
+
+  /* Typography Tokens */
+  --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-playfair), ui-serif, Georgia, serif;
+  --font-serif: var(--font-playfair), ui-serif, Georgia, serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+  }
+
+  ::selection {
+    background-color: var(--terracotta);
+    color: var(--cream);
+  }
+}
