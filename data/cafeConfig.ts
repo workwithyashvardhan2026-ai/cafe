@@ -150,11 +150,11 @@ export const cafeConfig: CafeConfig = {
   },
 
   contact: {
-    phoneDisplay: "+91 98290 45120",
-    phoneHref: "tel:+919829045120",
-    whatsappNumber: "919829045120",
+    phoneDisplay: "+91 80800 92321",
+    phoneHref: "tel:+918080092321",
+    whatsappNumber: "918080092321",
     whatsappUrl:
-      "https://wa.me/919829045120?text=Hi%20The%20Terracotta%20Brew%2C%20I%27d%20like%20to%20inquire%20about%20a%20table.",
+      "https://wa.me/918080092321?text=Hi%20The%20Terracotta%20Brew%2C%20I%27d%20like%20to%20inquire%20about%20a%20table.",
     email: "hello@terracottabrew.in",
   },
 
